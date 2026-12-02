@@ -8,14 +8,16 @@
 <br>
 
 <!-- NAME / TAGLINE - animated typing -->
-<a href="https://github.com/CHANDU-M05">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=3B82F6&center=true&vCenter=true&width=560&lines=Chandu+M;AI%2FML+%26+Backend+Engineering;Final-Year+CSE+%40+Atria;01100011+01101111+01100100+01100101" alt="typing banner">
+<a href="https://chandu-m-portfolio.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Chandu+M;Software+Engineer+%7C+AI+%26+Backend;Full-Stack+%C2%B7+Automation+%C2%B7+QA;Final-Year+CSE+%40+Atria+%2727" alt="typing banner">
 </a>
 
 <br>
 
 <!-- SOCIALS -->
+<a href="https://chandu-m-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-050505?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/chandu-m-001127291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:chanduu046@gmail.com"><img src="https://img.shields.io/badge/Email-D90429?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 <img src="https://komarev.com/ghpvc/?username=CHANDU-M05&style=flat&color=3b82f6&label=profile+views" alt="profile views">
 
@@ -29,13 +31,12 @@
 $ cat about.txt
 ```
 
-Hi, I'm **Chandu M**. Final-year CSE student building AI/ML and backend systems that
-solve real problems, not just tutorial ones.
+Hi, I'm **Chandu M** — **Software Engineer | AI Engineering | Backend & Full-Stack Development** based in Bengaluru, India (B.E. CSE, Atria Institute of Technology, graduating May 2027).
 
-- Currently building **[KisanMitra](https://github.com/CHANDU-M05/kisanmitra)** — an ML-based agri price forecasting and advisory platform for Karnataka smallholder farmers
-- Learning **enterprise IT support (L1/L2)** alongside my ML work
-- Also **Secretary Operations at Rotaract Club, Atria Institute of Technology**
-- Fun fact: **I've had my headline result nearly break because of a temporal leakage bug — now I re-check every benchmark with `TimeSeriesSplit`**
+- **Live Portfolio:** [chandu-m-portfolio.vercel.app](https://chandu-m-portfolio.vercel.app/)
+- **Internships:** AI Engineer Intern @ **DeepAgentLabs** (`18/18` guardrail tests) · Backend Track Intern @ **FlyRank AI** (`16 weeks`) · Multi-Agent AI @ **Infosys Springboard** (**Veritas**)
+- **Flagship Build:** **[KisanMitra](https://github.com/CHANDU-M05/kisanmitra)** ([Live](https://kisanmitra.pages.dev/farmer)) — `MAPE 19.19% → 13.90%`, `MAE ₹371 → ₹268/qtl`, `R² 0.4029 → 0.6853`, `25/25` live E2E checks
+- **Testing & Ops:** **369** passing `pytest` tests on [Supply Chain Control Tower](https://github.com/CHANDU-M05/Supply-Chain-Control-Tower-Agent) · **Secretary Operations** @ Rotaract Atria (`n8n` + Google Workspace + Telegram across `10+` teams & `200+` members)
 
 <br>
 
@@ -43,7 +44,7 @@ solve real problems, not just tutorial ones.
 
 ## `~/` toolbox
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,postgres,sqlite,git,github,vscode&perline=8" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,nextjs,ts,postgres,docker,githubactions,linux,git&perline=10" alt="tech stack">
 
 </div>
 
@@ -176,12 +177,13 @@ solve real problems, not just tutorial ones.
 
 <sub>
 
-| project | stack |
-|---|---|
-| **[kisanmitra](https://github.com/CHANDU-M05/kisanmitra)** | `React` `FastAPI` `PostgreSQL` `pgvector` `Gemini` |
-| **[retention-agent](https://github.com/CHANDU-M05/retention-agent)** | `Python` |
-| **[DocLens](https://github.com/CHANDU-M05/DocLens)** | `Python` |
-| **[Insight_AI](https://github.com/CHANDU-M05/Insight_AI)** | `Python` |
+| project | stack | highlights |
+|---|---|---|
+| **[KisanMitra](https://github.com/CHANDU-M05/kisanmitra)** ([Live](https://kisanmitra.pages.dev/farmer)) | `React` `FastAPI` `Python ML` `PostgreSQL` | `MAPE 19.19% → 13.90%` · `25/25` E2E |
+| **[Veritas](https://github.com/springboardmentor23232a-eng/AI-Powered-Multi-Agent-System-for-Market-Analysis-and-Research)** | `LangGraph` `FastAPI` `PostgreSQL` `pytest` | 5-agent research + claim ledger |
+| **[Agentic Sidecar](https://github.com/CHANDU-M05/agentic-sidecar)** ([Docs](https://github.com/CHANDU-M05/agentic-sidecar-blog)) | `Python` `LangGraph` `pytest` | `18/18` runtime guardrail tests |
+| **[Supply Chain Control Tower](https://github.com/CHANDU-M05/Supply-Chain-Control-Tower-Agent)** | `Python` `FastAPI` `Streamlit` `pytest` | `369` passing `pytest` tests |
+| **[DocLens](https://github.com/CHANDU-M05/DocLens)** · **[HireMatch](https://github.com/CHANDU-M05/HireMatch)** · **[Insight_AI](https://github.com/CHANDU-M05/Insight_AI)** | `Python` `LLM APIs` | Multi-LLM analysis & automation |
 
 </sub>
 
